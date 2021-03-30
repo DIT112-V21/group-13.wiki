@@ -1,4 +1,6 @@
 Welcome to the group-13 wiki!
+A software that allows an end user to control a smart car remotely in a less traditional way by using the GUI we created (either a mobile app or a web based controller). Besides, the smart car can detect obstacles around it and avoid it using embedded sensors for it to travel freely.
+
 
 Milestones/Features:
 0.Environment settings
