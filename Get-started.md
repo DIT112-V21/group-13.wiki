@@ -16,7 +16,10 @@ Use the Android Studio to open the “JoystickTest” file and sync the “build
 
 
  
-Next, you should start the local broker(Here I use Hivemq-ce as an example) 
+Next, you should start the local broker(Here I use Hivemq-ce as an example)
+![Screenshot 2021-05-29 at 01 48 36](https://user-images.githubusercontent.com/81154027/120051206-062c8700-c020-11eb-9665-45db7b5fd48a.png)
+
+ 
 The default MQTThost is your local-IP and the default MQTTport is 1883.
 You can set the MQTThost in the “MainActivity.java”. 
 
