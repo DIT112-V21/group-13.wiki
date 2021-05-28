@@ -12,6 +12,8 @@ Software and platform:
 
 After you clone or download the whole project from our repository.
 Use the Android Studio to open the “JoystickTest” file and sync the “build.gradle”file.
+![Screenshot 2021-05-29 at 01 46 08](https://user-images.githubusercontent.com/81154027/120051122-acc45800-c01f-11eb-8578-0ff4b818964b.png)
+
 
  
 Next, you should start the local broker(Here I use Hivemq-ce as an example) 
