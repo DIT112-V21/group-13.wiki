@@ -5,4 +5,6 @@ Functional requirements:
 4) The car should provide the angle of turn when moving from a straight path.
 
 Non-functional requirements: 
+1) 98% of the users should be able to change the direction without facing any trouble.
+2) 98% of the user should be able to see the correct turning angle when turning the car.
 
