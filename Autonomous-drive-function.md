@@ -18,3 +18,5 @@ User stories:
 1) As a user I want the car to be able to drive automatically, so that I can travel when I am too tired to drive as well.
 
 2) As a user I want autonomous drive function to work smoothly, so that I can be safe when car drives automatically.
+
+3) As a user I want to control autonomous drive function manually, so that I can change it whenever I need to. 
