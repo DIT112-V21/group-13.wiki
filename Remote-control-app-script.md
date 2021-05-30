@@ -4,5 +4,5 @@ Functional requirements:
 3) The system should be able to be download in android or run through a website.  
 
 Non-functional requirements: 
-1) The system should allow the user to see if there are any updates in every 2 weeks.
+1) The system should allow the user to see if there are any updates once in every 2 weeks.
 2) 99% of the users should be able to use the application with no interference.
