@@ -10,3 +10,6 @@ Non-functional requirements:
 
 
 Scenario: The car owner wants to check pedestrians and other cars around, when they are changing lanes. The owner uses camera function to check if any cars or pedestrians are around when the car is changing lanes.
+
+
+Scenario: The car owner having a problem with parking because of a problem with car window and the car is in a tight place. The owner gets help from the remote-control and camera function to park the car.
