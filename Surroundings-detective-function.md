@@ -8,3 +8,5 @@ Non-functional requirements:
 1) 98% of the users should be able to change the direction without facing any trouble.
 2) 98% of the user should be able to see the correct turning angle when turning the car.
 
+Scenario: The car owner having problems concentrating while driving, the surrounding detective function will stop the car if the car is close to crash to another car.
+
