@@ -13,3 +13,6 @@ Scenario: The car owner wants to check pedestrians and other cars around, when t
 
 
 Scenario: The car owner having a problem with parking because of a problem with car window and the car is in a tight place. The owner gets help from the remote-control and camera function to park the car.
+
+
+User Story: As a user I want a smooth working joystick button, so that I can use the car remotely in a comfortable way.
