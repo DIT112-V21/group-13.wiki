@@ -11,7 +11,8 @@ Non-functional requirements:
 3) The light sensor should flicker within 1 second after detecting the obstacle.
 
 
-Scenario: Scenario: The car owner struggles to drive and having problems concentrating; autonomous drive function takes over and drives for the owner for some time.
+Scenario:
+1) The car owner struggles to drive and having problems concentrating; autonomous drive function takes over and drives for the owner for some time.
 
 
 User stories:
