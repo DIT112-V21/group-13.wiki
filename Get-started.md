@@ -59,8 +59,7 @@ Open the SMCE(SmartCarEmulator) to compile “joystickcar.ino” and run the and
 Click the “REGISTER” to register an account. Make sure you enter the same password twice. After you confirm your account, click 'back' to log into the system.
 
 
-<img width="325" alt="Screenshot 2021-05-30 at 02 24 47" src="https://user-images.githubusercontent.com/81154027/120088326-837b100-c0ef-11eb-91bf-847a526790cc.png">
-
+<img width="325" alt="Screenshot 2021-05-30 at 02 24 47" src="https://user-images.githubusercontent.com/81154027/120106470-52c9ac80-c15d-11eb-8580-f6d3f74dd497.png">
 
 
 
