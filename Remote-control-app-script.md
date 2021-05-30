@@ -6,3 +6,5 @@ Functional requirements:
 Non-functional requirements: 
 1) The system should allow the user to see if there are any updates once in every 2 weeks.
 2) 99% of the users should be able to use the application with no interference.
+
+Use Case 
