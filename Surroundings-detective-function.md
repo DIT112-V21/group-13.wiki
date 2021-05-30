@@ -10,4 +10,6 @@ Non-functional requirements:
 
 Scenario: The car owner having problems concentrating while driving, the surrounding detective function will stop the car if the car is close to crash to another car.
 
-User Story: As a user I want car to good timed obstacle avoidance system, so that break will not be hard.
+User Story: 
+1) As a user I want car to good timed obstacle avoidance system, so that break will not be hard.
+2) As a user I want the car to have an obstacle avoidance system, so that crashes can be avoided.
