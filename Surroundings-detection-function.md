@@ -11,6 +11,8 @@ Non-functional requirements:
 Scenario: 
 1) The car owner having problems concentrating while driving, the surrounding detective function will stop the car if the car is close to crash to another car.
 
+2)The car owner let's the car drive automatically, while owner takes care of their kids, surroundings detection function will make the car stop when there are pedestrians around the car.
+
 User Story: 
 
 1) As a user I want the car to have an obstacle avoidance system, so that crashes can be avoided.
