@@ -17,6 +17,9 @@ Scenario:
 1) The car owner has just finished some shopping and is finding it hard to get all the bags to the car. The owner can
  log into the app and control the car with the joystick and bring the car to them.
 
+2) The owner wants to use the app from a different device than usual. The owner logs in to their details and can check the car from a
+different device than  usual.
+
 
 User Story:  
 1) As a user I want a smooth working UI, so that I can use the functions of the app properly.
