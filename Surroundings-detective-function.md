@@ -6,5 +6,5 @@ Functional requirements:
 
 
 Non-functional requirements: 
-1) Feedback or the result is clearly defined
+1) Feedback or the result is clearly defined.
 2) Car should provide the angle of turn when moving from a straight path.
