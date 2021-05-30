@@ -13,3 +13,5 @@ Non-functional requirements:
 3) 98% of the information provided for the user on how to navigate the car should be correct.
 4) 80% of the users should find the application attractive and user friendly.
 
+User Story:  As a user I want a smooth working UI, so that I can use the functions of the app properly.
+
