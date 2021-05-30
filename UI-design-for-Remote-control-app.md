@@ -13,6 +13,11 @@ Non-functional requirements:
 3) 98% of the information provided for the user on how to navigate the car should be correct.
 4) 80% of the users should find the application attractive and user friendly.
 
+Scenario:
+1) The car owner has just finished some shopping and is finding it hard to get all the bags to the car. The owner can
+ log into the app and control the car with the joystick and bring the car to them.
+
+
 User Story:  
 1) As a user I want a smooth working UI, so that I can use the functions of the app properly.
 2) As a user I want a video screen in the app, so that I can see my car surroundings while controlling it.
