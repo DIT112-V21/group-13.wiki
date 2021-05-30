@@ -6,4 +6,4 @@ Functional requirements:
 Non-functional requirements:
 1) 99% of all the test cases should pass the test runs.
 2) 98% of all the necessary tasks should be able to perform by the UI.
-3) 99.9% of all the CI integration should work efficiently.
+3) 99.9% of all the CI integration should work efficiently without any interruption.
