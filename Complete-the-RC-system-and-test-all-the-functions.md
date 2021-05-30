@@ -20,3 +20,5 @@ User Stories:
 1)As a user I want a smooth working joystick button, so that I can use the car remotely in a comfortable way.
 
 2)As a user I want to have good timed camera system, so that I can use a camera with no delays.
+
+3)As a user I want a good good timed break button, so that when I use it, it would be timed properly with no delays.
