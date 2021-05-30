@@ -1,6 +1,10 @@
 Functional requirements:
-1) The system should allow the user to control and navigate the car
+1) The system should allow the user to log in to the system.
+2) The system should check the database and allow the user to register to the system if the user is not already registered.
+3) The system should display a "Successful" message once the user logs in successfully.
+4) The user should be able to choose between autonomous driving and manual driving.
+3) The system should allow the user to control and navigate the car using the application. 
 
 Non-functional requirements:
-1) System should provide information on how to navigate the car
-2) System should have attractive and user friendly interface
+1) System should provide information on how to navigate the car.
+2) System should have attractive and user friendly interface.
