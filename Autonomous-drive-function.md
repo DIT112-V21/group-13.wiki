@@ -10,5 +10,9 @@ Non-functional requirements:
 2) The car should react to the detected obstacles within 2 seconds.
 3) The light sensor should flicker within 1 second after detecting the obstacle.
 
+
+Scenario: Scenario: The car owner struggles to drive and having problems concentrating; autonomous drive function takes over and drives for the owner for some time.
+
+
 User stories:
 1) As a user I want the car to be able to drive automatically, so that I can travel when I am too tired to drive as well.
