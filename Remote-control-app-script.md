@@ -13,5 +13,5 @@ The car owner needs to update the most recent update available for the system if
 
 User Story:
 
-As a user I want the system to provide updates once in two weeks so that the functions would work perfectly and more efficiently without bugs or issues.
-As a user I want the system to be available as an application based and as well as a web based software.
+1) As a user I want the system to provide updates once in two weeks so that the functions would work perfectly and more efficiently without bugs or issues.
+2) As a user I want the system to be available as an application based and as well as a web based software.
