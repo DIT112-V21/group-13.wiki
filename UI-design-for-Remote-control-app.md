@@ -16,3 +16,4 @@ Non-functional requirements:
 User Story:  
 1) As a user I want a smooth working UI, so that I can use the functions of the app properly.
 2) As a user I want a video screen in the app, so that I can see my car surroundings while controlling it.
+3) As a user I want a user-friendly log in system, so that process of using the app would be smoother.
