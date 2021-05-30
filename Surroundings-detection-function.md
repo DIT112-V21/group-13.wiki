@@ -8,8 +8,10 @@ Non-functional requirements:
 1) 98% of the users should be able to change the direction without facing any trouble.
 2) 98% of the user should be able to see the correct turning angle when turning the car.
 
-Scenario: The car owner having problems concentrating while driving, the surrounding detective function will stop the car if the car is close to crash to another car.
+Scenario: 
+1) The car owner having problems concentrating while driving, the surrounding detective function will stop the car if the car is close to crash to another car.
 
 User Story: 
-1) As a user I want car to good timed obstacle avoidance system, so that break will not be hard.
-2) As a user I want the car to have an obstacle avoidance system, so that crashes can be avoided.
+
+1) As a user I want the car to have an obstacle avoidance system, so that crashes can be avoided.
+2) As a user I want the obstacle avoidance system to be accurate, so that the car would not crash due to delays in the system.
