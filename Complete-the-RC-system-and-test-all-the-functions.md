@@ -3,4 +3,4 @@ Functional requirements:
 2) The UI should be able to perform all the necessary tasks
 
 Non-functional requirements:
-1)CI integration should work with full efficiency with no bugs
+1) CI integration should work with full efficiency with no bugs
