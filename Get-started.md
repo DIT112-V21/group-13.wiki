@@ -33,22 +33,3 @@ Then, use the Arduino IDE to open the “joystickcar.ino”. And set the same ho
   
 
 Open the SMCE(SmartCarEmulator) to compile “joystickcar.ino” and run the android studio “JoystickTest” project.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
