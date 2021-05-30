@@ -1,5 +1,6 @@
 Functional requirements: 
-1) Detected results should be able to navigate the car automatically.
+1) The sensors should detect obstacles when autonomous drive function is activated.
+3) The car should be able to navigate automatically according to the detected results.
 2) The car should allow Light sensors to flicker if an obstacle is detected.
 	
 Non-functional requirements:
