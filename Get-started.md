@@ -56,13 +56,10 @@ Open the SMCE(SmartCarEmulator) to compile “joystickcar.ino” and run the and
 
 
 
-Click the “REGISTER” to register an account. Make sure you enter the same password twice. After you confirm you account, click back to login the system
+Click the “REGISTER” to register an account. Make sure you enter the same password twice. After you confirm your account, click 'back' to log into the system.
 
 
-<img width="325" alt="Screenshot 2021-05-30 at 02 24 47" src="https://user-images.githubusercontent.com/81154027/120088326-8837b100-c0ef-11eb-91bf-847a526790cc.png">
-
-
-
+<img width="325" alt="Screenshot 2021-05-30 at 02 24 47" src="https://user-images.githubusercontent.com/81154027/120088326-837b100-c0ef-11eb-91bf-847a526790cc.png">
 
 
 
@@ -99,7 +96,10 @@ Click the “REGISTER” to register an account. Make sure you enter the same pa
 
 
 
-When you login into the system successfully. You need to start the SMCE car and click the connect button to connect with the car. The camera will work after you click the black space above the joystick. After the image appears, you can control the car by moving the red joystick.
+
+
+
+When you login into the system successfully, you need to start the SMCE car and click the connect button to connect with the car. The camera will work after you click the black space above the joystick. After the image appears, you can control the car by moving the red joystick.
 
 <img width="326" alt="Screenshot 2021-05-30 at 02 25 48" src="https://user-images.githubusercontent.com/81154027/120088355-bcab6d00-c0ef-11eb-973b-2210e08d0893.png">
 
