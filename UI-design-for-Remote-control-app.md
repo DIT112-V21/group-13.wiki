@@ -10,4 +10,6 @@ Functional requirements:
 Non-functional requirements:
 1) 90% of all users should be able to log in to the system within 2 minutes.
 2) 99% of all the users who are logged in should be able to control and navigate the car.
-3) 80% of the users should find the application attractive and user friendly.
+3) 98% of the information provided for the user on how to navigate the car should be correct.
+4) 80% of the users should find the application attractive and user friendly.
+
