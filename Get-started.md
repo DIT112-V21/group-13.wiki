@@ -27,6 +27,9 @@ You can set the MQTThost in the “MainActivity.java”.
  
 
 Then, use the Arduino IDE to open the “joystickcar.ino”. And set the same host, port, USERNAME, and PASSWORD.
+
+<img width="605" alt="Screenshot 2021-05-30 at 02 17 08" src="https://user-images.githubusercontent.com/81154027/120088040-3ee66200-c0ed-11eb-9134-2d1d7cddfcd2.png">
+
   
 
 Open the SMCE(SmartCarEmulator) to compile “joystickcar.ino” and run the android studio “JoystickTest” project.
