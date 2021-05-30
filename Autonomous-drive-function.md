@@ -16,3 +16,5 @@ Scenario: Scenario: The car owner struggles to drive and having problems concent
 
 User stories:
 1) As a user I want the car to be able to drive automatically, so that I can travel when I am too tired to drive as well.
+
+2) As a user I want autonomous drive function to work smoothly, so that I can be safe when car drives automatically.
