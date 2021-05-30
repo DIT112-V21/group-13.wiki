@@ -7,3 +7,6 @@ Non-functional requirements:
 1) 99% of all the test cases should pass the test runs.
 2) 98% of all the necessary tasks should be able to perform by the UI.
 3) 99.9% of all the CI integration should work efficiently without any interruption.
+
+Scenario: The car owner having a problem with parking because of a problem with car window and the car is in a tight place. The owner gets help from the remote-control and camera function to park the car.
+Scenario: The car owner wants to check pedestrians and other cars around, when they are changing lanes. The owner uses camera function to check if any cars or pedestrians are around when the car is changing lanes.
